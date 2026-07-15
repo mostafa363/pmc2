@@ -1,0 +1,5 @@
+# Dossiers de tuning keras-tuner (plusieurs Mo, regenerables)
+tuning_pima/
+tuning_logs/
+__pycache__/
+*.pyc
